@@ -4,7 +4,7 @@ A Full Stack Employee Management System developed using Java, Spring Boot, React
 
 ## Features
 
-* Add New Employee
+* Add Employee
 * Update Employee Details
 * Delete Employee Records
 * View Employee List
@@ -32,23 +32,31 @@ A Full Stack Employee Management System developed using Java, Spring Boot, React
 
 * MySQL
 
-### Tools & Technologies
+### Tools
 
 * Maven
 * Git
 * GitHub
 * VS Code
-* IntelliJ IDEA
 
 ## Project Structure
 
+```text
 employee-management-system
+│
+├── emsapp        (Spring Boot Backend)
+│
+└── emsapp-view   (React Frontend)
+```
 
-├── emsapp-view (Frontend - React)
+## Run the Project
 
-└── emsapp (Backend - Spring Boot)
+### Backend
 
-## Installation & Setup
+```bash
+cd emsapp
+mvn spring-boot:run
+```
 
 ### Frontend
 
@@ -58,26 +66,20 @@ npm install
 npm run dev
 ```
 
-### Backend
+## Key Learnings
 
-```bash
-cd emsapp
-mvn spring-boot:run
-```
-
-## Learning Outcomes
-
-* Full Stack Development
-* RESTful API Development
-* React Component Architecture
+* Full Stack Web Development
+* REST API Development
+* React Frontend Integration
 * Spring Boot Backend Development
-* Database Integration using MySQL
+* MySQL Database Connectivity
 * Git & GitHub Version Control
 
 ## Author
 
 **Aishwarya Pratap Singh**
 
-Java Full Stack Developer | React Developer | Software Developer
+B.Tech (Information Technology) | Java Full Stack Developer
+
 
 
