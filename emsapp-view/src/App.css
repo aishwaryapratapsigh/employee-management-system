@@ -1,0 +1,10 @@
+.app-container {
+  min-height: 100vh;              /* Full screen height */
+  background: url("/bg.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+}
+
+
+

@@ -1,0 +1,125 @@
+/* 🌈 Background with gradient animation */
+body {
+  background: linear-gradient(-45deg, #6a11cb, #2575fc, #ff6f61, #00c6ff);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  font-family: "Poppins", sans-serif;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* 🌟 Glassmorphism container */
+.container {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* 📝 Table styles */
+.table thead th {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: white;
+  text-align: center;
+  font-weight: 600;
+  font-size: 15px;
+  border: none;
+}
+
+.table tbody tr {
+  transition: all 0.3s ease-in-out;
+}
+
+.table tbody tr:hover {
+  background: rgba(0, 123, 255, 0.1);
+  transform: scale(1.01);
+}
+
+/* ✅ Buttons */
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-success {
+  background: linear-gradient(135deg, #28a745, #34d058);
+}
+
+.btn-success:hover {
+  box-shadow: 0px 4px 12px rgba(40, 167, 69, 0.5);
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #dc3545, #ff6f61);
+}
+
+.btn-danger:hover {
+  box-shadow: 0px 4px 12px rgba(220, 53, 69, 0.5);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+}
+
+.btn-primary:hover {
+  box-shadow: 0px 4px 12px rgba(0, 123, 255, 0.5);
+}
+
+/* 🔔 Toast Notification */
+.toast-message {
+  position: fixed;
+  top: 15px;
+  right: 20px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 500;
+  z-index: 1000;
+  animation: slideIn 0.5s ease;
+}
+
+.toast-success {
+  background: linear-gradient(135deg, #28a745, #34d058);
+  color: white;
+}
+
+.toast-error {
+  background: linear-gradient(135deg, #dc3545, #ff6f61);
+  color: white;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(100%); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* 🔄 Skeleton Loader */
+.skeleton-loader {
+  height: 16px;
+  width: 200px;
+  background: linear-gradient(90deg, #e0e0e0 25%, #f8f8f8 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.5s infinite;
+  margin: auto;
+  border-radius: 6px;
+}
+
+@keyframes skeletonShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+
+
+
+
